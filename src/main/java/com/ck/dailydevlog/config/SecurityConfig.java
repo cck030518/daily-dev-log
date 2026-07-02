@@ -1,4 +1,4 @@
-package com.ck.dailydevlog.global.config;
+package com.ck.dailydevlog.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
